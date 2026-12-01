@@ -1,32 +1,32 @@
 {
-  "asof": "2026-11-30T18:12:42.281354+05:30",
+  "asof": "2026-12-02T01:41:49.548315+05:30",
   "market_open": false,
   "prices": {
-    "CUPID": 421.1,
-    "COFORGE": 2099.9,
-    "SUBEXLTD": 20.25,
-    "ETERNAL": 381.8,
-    "UJJIVANSFB": 56.29,
-    "JSWINFRA": 355.6,
-    "MOSCHIP": 160.79,
-    "STALLION": 169.1,
-    "EXIDEIND": 393.0,
-    "EMCURE": 2323.1,
-    "JAMNAAUTO": 127.99,
-    "CHENNPETRO": 1318.0,
-    "TATACAP": 338.0,
-    "PREMIERENE": 835.9,
-    "CHAMBLFERT": 365.75,
-    "RITES": 185.45,
-    "GPPL": 170.8,
-    "JSWENERGY": 478.2,
-    "WIPRO": 193.56,
-    "TEJASNET": 399.25,
-    "SARDAEN": 465.3
+    "CUPID": 431.0,
+    "COFORGE": 2082.0,
+    "SUBEXLTD": 20.81,
+    "ETERNAL": 373.6,
+    "UJJIVANSFB": 56.3,
+    "JSWINFRA": 353.1,
+    "MOSCHIP": 161.84,
+    "STALLION": 177.4,
+    "EXIDEIND": 389.5,
+    "EMCURE": 2357.8,
+    "JAMNAAUTO": 126.95,
+    "CHENNPETRO": 1288.0,
+    "TATACAP": 341.9,
+    "PREMIERENE": 831.0,
+    "CHAMBLFERT": 362.65,
+    "RITES": 187.0,
+    "GPPL": 172.33,
+    "JSWENERGY": 505.25,
+    "WIPRO": 195.68,
+    "TEJASNET": 447.95,
+    "SARDAEN": 475.0
   },
   "trend": {
     "CUPID": {
-      "week1": "1st white",
+      "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white"
@@ -40,8 +40,8 @@
     "SUBEXLTD": {
       "week1": "2nd red",
       "week2": "2nd red",
-      "week3": "2nd red",
-      "week4": "1st white"
+      "week3": "1st white",
+      "week4": "2nd white"
     },
     "ETERNAL": {
       "week1": "2nd white",
@@ -50,79 +50,79 @@
       "week4": "2nd white"
     },
     "UJJIVANSFB": {
-      "week1": "2nd red",
-      "week2": "1st white",
-      "week3": "2nd white",
-      "week4": "1st red"
+      "week1": "1st white",
+      "week2": "2nd white",
+      "week3": "1st red",
+      "week4": "2nd red"
     },
     "JSWINFRA": {
-      "week1": "1st white",
+      "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white"
     },
     "MOSCHIP": {
-      "week1": "2nd red",
-      "week2": "1st white",
-      "week3": "1st red",
+      "week1": "1st white",
+      "week2": "1st red",
+      "week3": "2nd red",
       "week4": "2nd red"
     },
     "STALLION": {
-      "week1": "2nd red",
-      "week2": "1st white",
-      "week3": "1st red",
+      "week1": "1st white",
+      "week2": "1st red",
+      "week3": "2nd red",
       "week4": "2nd red"
     },
     "EXIDEIND": {
-      "week1": "2nd red",
-      "week2": "1st white",
+      "week1": "1st white",
+      "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white"
     },
     "EMCURE": {
-      "week1": "1st white",
+      "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white"
     },
     "JAMNAAUTO": {
-      "week1": "2nd red",
-      "week2": "1st white",
-      "week3": "2nd white",
-      "week4": "1st red"
+      "week1": "1st white",
+      "week2": "2nd white",
+      "week3": "1st red",
+      "week4": "2nd red"
     },
     "CHENNPETRO": {
+      "week1": "1st red",
+      "week2": "2nd red",
+      "week3": "2nd red",
+      "week4": "2nd red"
+    },
+    "TATACAP": {
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "1st red",
+      "week4": "2nd red"
+    },
+    "PREMIERENE": {
       "week1": "2nd white",
       "week2": "1st red",
       "week3": "2nd red",
       "week4": "2nd red"
     },
-    "TATACAP": {
-      "week1": "1st white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "1st red"
-    },
-    "PREMIERENE": {
-      "week1": "1st white",
-      "week2": "2nd white",
-      "week3": "1st red",
-      "week4": "2nd red"
-    },
     "CHAMBLFERT": {
-      "week1": "1st white",
-      "week2": "2nd white",
-      "week3": "1st red",
+      "week1": "2nd white",
+      "week2": "1st red",
+      "week3": "2nd red",
       "week4": "2nd red"
     },
     "RITES": {
-      "week1": "2nd red",
-      "week2": "1st white",
-      "week3": "1st red",
+      "week1": "1st white",
+      "week2": "1st red",
+      "week3": "2nd red",
       "week4": "2nd red"
     },
     "GPPL": {
-      "week1": "1st white",
+      "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white"
@@ -130,50 +130,50 @@
     "JSWENERGY": {
       "week1": "2nd white",
       "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "1st red"
+      "week3": "1st red",
+      "week4": "2nd red"
     },
     "WIPRO": {
       "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "1st red",
-      "week4": "2nd red"
+      "week2": "1st red",
+      "week3": "2nd red",
+      "week4": "1st white"
     },
     "TEJASNET": {
-      "week1": "2nd red",
-      "week2": "1st white",
-      "week3": "1st red",
-      "week4": "2nd red"
+      "week1": "1st white",
+      "week2": "1st red",
+      "week3": "2nd red",
+      "week4": "1st white"
     },
     "SARDAEN": {
       "week1": "2nd red",
-      "week2": "2nd red",
-      "week3": "1st white",
+      "week2": "1st white",
+      "week3": "2nd white",
       "week4": "2nd white"
     }
   },
   "stochrsi": {
-    "CUPID": 37.7,
-    "COFORGE": 49.0,
-    "SUBEXLTD": 35.4,
-    "ETERNAL": 93.2,
+    "CUPID": 56.0,
+    "COFORGE": 64.9,
+    "SUBEXLTD": 53.5,
+    "ETERNAL": 100.0,
     "UJJIVANSFB": 32.8,
-    "JSWINFRA": 64.4,
-    "MOSCHIP": 26.7,
-    "STALLION": 0.0,
-    "EXIDEIND": 61.9,
-    "EMCURE": 85.7,
-    "JAMNAAUTO": 27.9,
+    "JSWINFRA": 58.9,
+    "MOSCHIP": 35.1,
+    "STALLION": 7.0,
+    "EXIDEIND": 63.7,
+    "EMCURE": 90.7,
+    "JAMNAAUTO": 18.9,
     "CHENNPETRO": 0.0,
-    "TATACAP": 53.4,
-    "PREMIERENE": 0.0,
-    "CHAMBLFERT": 80.7,
-    "RITES": 20.7,
-    "GPPL": 100.0,
-    "JSWENERGY": 58.8,
-    "WIPRO": 82.6,
-    "TEJASNET": 3.5,
-    "SARDAEN": 57.2
+    "TATACAP": 56.8,
+    "PREMIERENE": 20.9,
+    "CHAMBLFERT": 62.0,
+    "RITES": 14.9,
+    "GPPL": 61.6,
+    "JSWENERGY": 83.1,
+    "WIPRO": 89.7,
+    "TEJASNET": 36.5,
+    "SARDAEN": 66.9
   },
   "errors": []
 }
