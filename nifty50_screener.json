@@ -1,506 +1,506 @@
 {
-  "asof": "2026-12-18T21:47:00.139954+05:30",
+  "asof": "2026-12-25T22:44:58.875017+05:30",
   "universe_size": 50,
   "stocks": {
     "ADANIENT": {
-      "cmp": 2385.8,
-      "week1": "2nd white",
-      "week2": "1st red",
+      "cmp": 2286.8,
+      "week1": "1st red",
+      "week2": "2nd red",
       "week3": "2nd red",
       "week4": "2nd red",
       "stochrsi": 0.0,
-      "stochrsi_prev": 5.8,
+      "stochrsi_prev": 0.0,
       "signal": "neutral"
     },
     "ADANIPORTS": {
-      "cmp": 1825.4,
-      "week1": "2nd white",
-      "week2": "1st red",
-      "week3": "1st white",
-      "week4": "1st red",
-      "stochrsi": 22.5,
-      "stochrsi_prev": 46.7,
+      "cmp": 1797.3,
+      "week1": "1st red",
+      "week2": "1st white",
+      "week3": "1st red",
+      "week4": "2nd red",
+      "stochrsi": 8.9,
+      "stochrsi_prev": 22.5,
       "signal": "neutral"
     },
     "APOLLOHOSP": {
-      "cmp": 9628.0,
+      "cmp": 9457.5,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white",
-      "stochrsi": 100.0,
+      "stochrsi": 87.1,
       "stochrsi_prev": 100.0,
       "signal": "buy"
     },
     "ASIANPAINT": {
-      "cmp": 2536.7,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 74.7,
-      "stochrsi_prev": 98.9,
-      "signal": "sell"
-    },
-    "AXISBANK": {
-      "cmp": 1405.4,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 63.7,
-      "stochrsi_prev": 92.2,
-      "signal": "buy"
-    },
-    "BAJAJ-AUTO": {
-      "cmp": 10351.0,
-      "week1": "1st red",
-      "week2": "2nd red",
-      "week3": "2nd red",
-      "week4": "1st white",
-      "stochrsi": 37.9,
-      "stochrsi_prev": 34.3,
-      "signal": "neutral"
-    },
-    "BAJAJFINSV": {
-      "cmp": 1860.1,
-      "week1": "2nd white",
-      "week2": "1st red",
-      "week3": "2nd red",
-      "week4": "1st white",
-      "stochrsi": 87.4,
-      "stochrsi_prev": 89.2,
-      "signal": "buy"
-    },
-    "BAJFINANCE": {
-      "cmp": 1088.0,
-      "week1": "2nd white",
-      "week2": "1st red",
-      "week3": "2nd red",
-      "week4": "1st white",
-      "stochrsi": 74.3,
-      "stochrsi_prev": 79.3,
-      "signal": "buy"
-    },
-    "BEL": {
-      "cmp": 419.2,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 96.2,
-      "stochrsi_prev": 100.0,
-      "signal": "buy"
-    },
-    "BHARTIARTL": {
-      "cmp": 2002.4,
-      "week1": "2nd white",
-      "week2": "1st red",
-      "week3": "2nd red",
-      "week4": "2nd red",
-      "stochrsi": 53.4,
-      "stochrsi_prev": 59.5,
-      "signal": "buy"
-    },
-    "BSE": {
-      "cmp": 4317.1,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 95.4,
-      "signal": "buy"
-    },
-    "CIPLA": {
-      "cmp": 1589.5,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 100.0,
-      "signal": "buy"
-    },
-    "COALINDIA": {
-      "cmp": 388.15,
-      "week1": "2nd red",
-      "week2": "2nd red",
-      "week3": "2nd red",
-      "week4": "2nd red",
-      "stochrsi": 14.0,
-      "stochrsi_prev": 18.5,
-      "signal": "neutral"
-    },
-    "DRREDDY": {
-      "cmp": 1385.7,
+      "cmp": 2470.0,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "1st red",
-      "stochrsi": 89.1,
-      "stochrsi_prev": 82.7,
+      "stochrsi": 56.8,
+      "stochrsi_prev": 74.7,
       "signal": "buy"
     },
-    "EICHERMOT": {
-      "cmp": 8411.0,
+    "AXISBANK": {
+      "cmp": 1393.3,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "1st red",
+      "stochrsi": 58.5,
+      "stochrsi_prev": 63.7,
+      "signal": "buy"
+    },
+    "BAJAJ-AUTO": {
+      "cmp": 10385.0,
+      "week1": "2nd red",
+      "week2": "2nd red",
+      "week3": "1st white",
+      "week4": "1st red",
+      "stochrsi": 45.0,
+      "stochrsi_prev": 37.9,
+      "signal": "neutral"
+    },
+    "BAJAJFINSV": {
+      "cmp": 1823.7,
+      "week1": "1st red",
+      "week2": "2nd red",
+      "week3": "1st white",
+      "week4": "1st red",
+      "stochrsi": 73.4,
+      "stochrsi_prev": 87.4,
+      "signal": "buy"
+    },
+    "BAJFINANCE": {
+      "cmp": 1075.0,
+      "week1": "1st red",
+      "week2": "2nd red",
+      "week3": "1st white",
+      "week4": "1st red",
+      "stochrsi": 65.8,
+      "stochrsi_prev": 74.3,
+      "signal": "buy"
+    },
+    "BEL": {
+      "cmp": 412.4,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 100.0,
+      "stochrsi": 82.0,
+      "stochrsi_prev": 96.2,
       "signal": "buy"
     },
-    "ETERNAL": {
-      "cmp": 410.25,
+    "BHARTIARTL": {
+      "cmp": 1940.0,
+      "week1": "1st red",
+      "week2": "2nd red",
+      "week3": "2nd red",
+      "week4": "2nd red",
+      "stochrsi": 36.6,
+      "stochrsi_prev": 53.4,
+      "signal": "neutral"
+    },
+    "BSE": {
+      "cmp": 4251.0,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white",
-      "stochrsi": 100.0,
+      "stochrsi": 92.3,
       "stochrsi_prev": 100.0,
       "signal": "buy"
     },
-    "GRASIM": {
-      "cmp": 3136.8,
-      "week1": "1st white",
+    "CIPLA": {
+      "cmp": 1536.6,
+      "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white",
-      "stochrsi": 75.7,
-      "stochrsi_prev": 62.6,
-      "signal": "buy"
-    },
-    "HCLTECH": {
-      "cmp": 1446.1,
-      "week1": "1st white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 61.4,
+      "stochrsi": 75.6,
       "stochrsi_prev": 100.0,
       "signal": "sell"
     },
-    "HDFCBANK": {
-      "cmp": 876.45,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 100.0,
-      "signal": "buy"
-    },
-    "HDFCLIFE": {
-      "cmp": 596.7,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "1st red",
-      "week4": "1st white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 97.6,
-      "signal": "buy"
-    },
-    "HINDALCO": {
-      "cmp": 925.6,
+    "COALINDIA": {
+      "cmp": 383.0,
       "week1": "2nd red",
       "week2": "2nd red",
       "week3": "2nd red",
-      "week4": "1st white",
-      "stochrsi": 75.6,
-      "stochrsi_prev": 49.4,
-      "signal": "buy"
+      "week4": "2nd red",
+      "stochrsi": 0.0,
+      "stochrsi_prev": 14.0,
+      "signal": "neutral"
     },
-    "HINDUNILVR": {
-      "cmp": 2177.6,
+    "DRREDDY": {
+      "cmp": 1329.5,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "1st red",
+      "week4": "2nd red",
+      "stochrsi": 41.3,
+      "stochrsi_prev": 89.1,
+      "signal": "neutral"
+    },
+    "EICHERMOT": {
+      "cmp": 8335.0,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white",
       "stochrsi": 92.5,
-      "stochrsi_prev": 98.0,
-      "signal": "buy"
-    },
-    "ICICIBANK": {
-      "cmp": 1636.3,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 76.8,
-      "stochrsi_prev": 92.6,
-      "signal": "buy"
-    },
-    "INDIGO": {
-      "cmp": 5582.0,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 74.5,
       "stochrsi_prev": 100.0,
-      "signal": "sell"
+      "signal": "buy"
     },
-    "INFY": {
-      "cmp": 1098.9,
-      "week1": "1st white",
+    "ETERNAL": {
+      "cmp": 407.15,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "2nd white",
+      "stochrsi": 91.5,
+      "stochrsi_prev": 100.0,
+      "signal": "buy"
+    },
+    "GRASIM": {
+      "cmp": 3123.4,
+      "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "1st red",
-      "stochrsi": 52.9,
-      "stochrsi_prev": 100.0,
-      "signal": "sell"
+      "stochrsi": 71.8,
+      "stochrsi_prev": 75.7,
+      "signal": "buy"
     },
-    "ITC": {
-      "cmp": 305.0,
+    "HCLTECH": {
+      "cmp": 1394.0,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "1st red",
+      "stochrsi": 42.1,
+      "stochrsi_prev": 61.4,
+      "signal": "neutral"
+    },
+    "HDFCBANK": {
+      "cmp": 859.8,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white",
-      "stochrsi": 98.3,
-      "stochrsi_prev": 99.5,
+      "stochrsi": 86.8,
+      "stochrsi_prev": 100.0,
       "signal": "buy"
     },
+    "HDFCLIFE": {
+      "cmp": 583.15,
+      "week1": "2nd white",
+      "week2": "1st red",
+      "week3": "1st white",
+      "week4": "1st red",
+      "stochrsi": 79.7,
+      "stochrsi_prev": 100.0,
+      "signal": "sell"
+    },
+    "HINDALCO": {
+      "cmp": 919.55,
+      "week1": "2nd red",
+      "week2": "2nd red",
+      "week3": "1st white",
+      "week4": "2nd white",
+      "stochrsi": 72.9,
+      "stochrsi_prev": 75.7,
+      "signal": "buy"
+    },
+    "HINDUNILVR": {
+      "cmp": 2125.0,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "1st red",
+      "stochrsi": 79.6,
+      "stochrsi_prev": 92.5,
+      "signal": "buy"
+    },
+    "ICICIBANK": {
+      "cmp": 1630.0,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "1st red",
+      "stochrsi": 74.2,
+      "stochrsi_prev": 76.8,
+      "signal": "buy"
+    },
+    "INDIGO": {
+      "cmp": 5300.0,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "1st red",
+      "stochrsi": 48.9,
+      "stochrsi_prev": 74.5,
+      "signal": "neutral"
+    },
+    "INFY": {
+      "cmp": 1083.5,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "1st red",
+      "week4": "2nd red",
+      "stochrsi": 46.9,
+      "stochrsi_prev": 52.9,
+      "signal": "neutral"
+    },
+    "ITC": {
+      "cmp": 296.5,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "1st red",
+      "stochrsi": 79.2,
+      "stochrsi_prev": 98.3,
+      "signal": "sell"
+    },
     "JIOFIN": {
-      "cmp": 210.12,
+      "cmp": 203.1,
+      "week1": "1st red",
+      "week2": "2nd red",
+      "week3": "2nd red",
+      "week4": "2nd red",
+      "stochrsi": 26.8,
+      "stochrsi_prev": 44.6,
+      "signal": "neutral"
+    },
+    "JSWSTEEL": {
+      "cmp": 1309.4,
       "week1": "2nd white",
       "week2": "1st red",
       "week3": "2nd red",
       "week4": "2nd red",
-      "stochrsi": 44.6,
-      "stochrsi_prev": 52.6,
-      "signal": "neutral"
-    },
-    "JSWSTEEL": {
-      "cmp": 1325.4,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "1st red",
-      "week4": "2nd red",
-      "stochrsi": 82.9,
-      "stochrsi_prev": 73.3,
+      "stochrsi": 72.0,
+      "stochrsi_prev": 82.9,
       "signal": "buy"
     },
     "KOTAKBANK": {
-      "cmp": 520.85,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 77.3,
-      "stochrsi_prev": 77.1,
-      "signal": "buy"
-    },
-    "LT": {
-      "cmp": 4324.8,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 88.7,
-      "signal": "buy"
-    },
-    "M&M": {
-      "cmp": 3462.0,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 85.0,
-      "stochrsi_prev": 87.6,
-      "signal": "buy"
-    },
-    "MARUTI": {
-      "cmp": 13576.0,
+      "cmp": 510.0,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "1st red",
-      "stochrsi": 83.1,
-      "stochrsi_prev": 89.4,
+      "stochrsi": 59.7,
+      "stochrsi_prev": 77.3,
       "signal": "buy"
     },
-    "MAXHEALTH": {
-      "cmp": 1142.9,
+    "LT": {
+      "cmp": 4220.0,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "2nd white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 97.7,
+      "stochrsi": 80.2,
+      "stochrsi_prev": 100.0,
       "signal": "buy"
     },
-    "NESTLEIND": {
-      "cmp": 1318.1,
+    "M&M": {
+      "cmp": 3442.0,
       "week1": "2nd white",
       "week2": "2nd white",
-      "week3": "1st red",
-      "week4": "1st white",
-      "stochrsi": 99.9,
-      "stochrsi_prev": 81.6,
+      "week3": "2nd white",
+      "week4": "2nd white",
+      "stochrsi": 82.0,
+      "stochrsi_prev": 85.0,
       "signal": "buy"
     },
-    "NTPC": {
-      "cmp": 322.55,
+    "MARUTI": {
+      "cmp": 13231.0,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "1st red",
       "week4": "2nd red",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 88.2,
+      "stochrsi": 71.0,
+      "stochrsi_prev": 83.1,
+      "signal": "buy"
+    },
+    "MAXHEALTH": {
+      "cmp": 1095.2,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "2nd white",
+      "stochrsi": 83.5,
+      "stochrsi_prev": 100.0,
+      "signal": "buy"
+    },
+    "NESTLEIND": {
+      "cmp": 1281.5,
+      "week1": "2nd white",
+      "week2": "1st red",
+      "week3": "1st white",
+      "week4": "1st red",
+      "stochrsi": 80.4,
+      "stochrsi_prev": 99.9,
+      "signal": "buy"
+    },
+    "NTPC": {
+      "cmp": 316.2,
+      "week1": "2nd white",
+      "week2": "1st red",
+      "week3": "2nd red",
+      "week4": "2nd red",
+      "stochrsi": 80.8,
+      "stochrsi_prev": 100.0,
       "signal": "buy"
     },
     "ONGC": {
-      "cmp": 217.0,
+      "cmp": 216.54,
       "week1": "2nd red",
       "week2": "2nd red",
       "week3": "2nd red",
       "week4": "2nd red",
-      "stochrsi": 17.3,
-      "stochrsi_prev": 28.2,
+      "stochrsi": 15.0,
+      "stochrsi_prev": 17.3,
       "signal": "neutral"
     },
     "POWERGRID": {
-      "cmp": 266.4,
+      "cmp": 267.8,
       "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "1st red",
-      "week4": "1st white",
-      "stochrsi": 94.1,
-      "stochrsi_prev": 90.5,
+      "week2": "1st red",
+      "week3": "1st white",
+      "week4": "2nd white",
+      "stochrsi": 99.7,
+      "stochrsi_prev": 94.1,
       "signal": "buy"
     },
     "RELIANCE": {
-      "cmp": 1246.0,
+      "cmp": 1228.8,
       "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "1st red",
+      "week2": "1st red",
+      "week3": "2nd red",
       "week4": "2nd red",
-      "stochrsi": 46.1,
-      "stochrsi_prev": 59.4,
+      "stochrsi": 40.4,
+      "stochrsi_prev": 46.1,
       "signal": "neutral"
     },
     "SBILIFE": {
-      "cmp": 1809.7,
+      "cmp": 1739.5,
+      "week1": "2nd white",
+      "week2": "1st red",
+      "week3": "2nd red",
+      "week4": "2nd red",
+      "stochrsi": 45.8,
+      "stochrsi_prev": 76.9,
+      "signal": "neutral"
+    },
+    "SBIN": {
+      "cmp": 1092.0,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "1st red",
       "week4": "2nd red",
-      "stochrsi": 76.9,
-      "stochrsi_prev": 66.8,
+      "stochrsi": 55.4,
+      "stochrsi_prev": 66.0,
       "signal": "buy"
     },
-    "SBIN": {
-      "cmp": 1112.0,
+    "SHRIRAMFIN": {
+      "cmp": 872.3,
+      "week1": "1st red",
+      "week2": "2nd red",
+      "week3": "2nd red",
+      "week4": "2nd red",
+      "stochrsi": 47.0,
+      "stochrsi_prev": 56.0,
+      "signal": "neutral"
+    },
+    "SUNPHARMA": {
+      "cmp": 2130.5,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "2nd white",
+      "stochrsi": 87.2,
+      "stochrsi_prev": 100.0,
+      "signal": "buy"
+    },
+    "TATACONSUM": {
+      "cmp": 1140.0,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "2nd white",
+      "week4": "2nd white",
+      "stochrsi": 83.8,
+      "stochrsi_prev": 96.5,
+      "signal": "buy"
+    },
+    "TATASTEEL": {
+      "cmp": 158.41,
+      "week1": "2nd red",
+      "week2": "2nd red",
+      "week3": "2nd red",
+      "week4": "2nd red",
+      "stochrsi": 8.5,
+      "stochrsi_prev": 21.1,
+      "signal": "neutral"
+    },
+    "TCS": {
+      "cmp": 2474.9,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "1st red",
       "stochrsi": 66.0,
-      "stochrsi_prev": 82.5,
+      "stochrsi_prev": 78.2,
       "signal": "buy"
-    },
-    "SHRIRAMFIN": {
-      "cmp": 889.0,
-      "week1": "2nd white",
-      "week2": "1st red",
-      "week3": "2nd red",
-      "week4": "2nd red",
-      "stochrsi": 56.0,
-      "stochrsi_prev": 58.3,
-      "signal": "buy"
-    },
-    "SUNPHARMA": {
-      "cmp": 2170.8,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 99.1,
-      "signal": "buy"
-    },
-    "TATACONSUM": {
-      "cmp": 1166.2,
-      "week1": "2nd white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 96.5,
-      "stochrsi_prev": 90.4,
-      "signal": "buy"
-    },
-    "TATASTEEL": {
-      "cmp": 163.04,
-      "week1": "2nd red",
-      "week2": "2nd red",
-      "week3": "2nd red",
-      "week4": "2nd red",
-      "stochrsi": 21.1,
-      "stochrsi_prev": 13.3,
-      "signal": "neutral"
-    },
-    "TCS": {
-      "cmp": 2540.0,
-      "week1": "1st white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 78.2,
-      "stochrsi_prev": 100.0,
-      "signal": "sell"
     },
     "TECHM": {
-      "cmp": 960.8,
-      "week1": "1st white",
-      "week2": "2nd white",
-      "week3": "2nd white",
-      "week4": "2nd white",
-      "stochrsi": 100.0,
-      "stochrsi_prev": 100.0,
-      "signal": "buy"
-    },
-    "TITAN": {
-      "cmp": 4662.6,
-      "week1": "2nd red",
-      "week2": "2nd red",
-      "week3": "1st white",
-      "week4": "2nd white",
-      "stochrsi": 50.2,
-      "stochrsi_prev": 53.9,
-      "signal": "buy"
-    },
-    "TMPV": {
-      "cmp": 257.1,
-      "week1": "2nd red",
-      "week2": "2nd red",
-      "week3": "2nd red",
-      "week4": "2nd red",
-      "stochrsi": 44.8,
-      "stochrsi_prev": 62.4,
-      "signal": "neutral"
-    },
-    "TRENT": {
-      "cmp": 3195.9,
+      "cmp": 890.7,
       "week1": "2nd white",
       "week2": "2nd white",
       "week3": "2nd white",
       "week4": "1st red",
-      "stochrsi": 75.4,
-      "stochrsi_prev": 79.8,
+      "stochrsi": 37.4,
+      "stochrsi_prev": 100.0,
+      "signal": "sell"
+    },
+    "TITAN": {
+      "cmp": 4776.0,
+      "week1": "2nd red",
+      "week2": "1st white",
+      "week3": "2nd white",
+      "week4": "2nd white",
+      "stochrsi": 64.5,
+      "stochrsi_prev": 50.2,
+      "signal": "buy"
+    },
+    "TMPV": {
+      "cmp": 249.75,
+      "week1": "2nd red",
+      "week2": "2nd red",
+      "week3": "2nd red",
+      "week4": "2nd red",
+      "stochrsi": 31.7,
+      "stochrsi_prev": 44.8,
+      "signal": "neutral"
+    },
+    "TRENT": {
+      "cmp": 3211.0,
+      "week1": "2nd white",
+      "week2": "2nd white",
+      "week3": "1st red",
+      "week4": "2nd red",
+      "stochrsi": 77.4,
+      "stochrsi_prev": 75.4,
       "signal": "buy"
     },
     "ULTRACEMCO": {
-      "cmp": 12119.0,
-      "week1": "2nd white",
-      "week2": "1st red",
+      "cmp": 11797.0,
+      "week1": "1st red",
+      "week2": "2nd red",
       "week3": "2nd red",
       "week4": "2nd red",
-      "stochrsi": 61.2,
-      "stochrsi_prev": 64.4,
-      "signal": "buy"
+      "stochrsi": 48.5,
+      "stochrsi_prev": 61.2,
+      "signal": "neutral"
     }
   },
   "errors": []
