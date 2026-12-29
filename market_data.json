@@ -1,28 +1,28 @@
 {
-  "asof": "2026-12-29T15:46:54.779865+05:30",
+  "asof": "2026-12-29T23:40:37.523714+05:30",
   "market_open": false,
   "prices": {
     "CUPID": 379.8,
     "COFORGE": 2235.0,
-    "SUBEXLTD": 18.33,
+    "SUBEXLTD": 18.31,
     "ETERNAL": 411.45,
     "UJJIVANSFB": 53.29,
     "JSWINFRA": 324.7,
-    "MOSCHIP": 151.34,
+    "MOSCHIP": 151.6,
     "STALLION": 182.0,
-    "EXIDEIND": 411.95,
-    "EMCURE": 2231.6,
+    "EXIDEIND": 409.2,
+    "EMCURE": 2220.1,
     "JAMNAAUTO": 112.5,
     "CHENNPETRO": 1128.2,
-    "TATACAP": 342.0,
+    "TATACAP": 343.0,
     "PREMIERENE": 700.9,
     "CHAMBLFERT": 333.75,
     "RITES": 179.5,
     "GPPL": 160.6,
     "JSWENERGY": 481.5,
     "WIPRO": 182.41,
-    "TEJASNET": 396.8,
-    "SARDAEN": 448.2
+    "TEJASNET": 399.3,
+    "SARDAEN": 450.15
   },
   "trend": {
     "CUPID": {
